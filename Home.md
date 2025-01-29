@@ -1,4 +1,9 @@
-# **Home** (Landing Page)
+# **Home**
+
+## TL;DR
+What: A Flutter app for Android/iOS/Web that captures or selects images, uses OpenAI for initial analysis, detects any QR codes, then re-analyzes the decoded text to highlight potential security risks.
+Why: Many QR codes hide malicious links or actions. The app helps users understand what a QR does before acting on it.
+Key Features: Camera capture, gallery import, AI-based text analysis, and modular code structure (home screen, camera screen, OpenAI service, QR utils).
 
 ## Overview
 **QR Analyzer Flutter App** is a cross-platform application that:
