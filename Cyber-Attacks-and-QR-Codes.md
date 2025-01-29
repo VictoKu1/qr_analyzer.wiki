@@ -1,5 +1,11 @@
 # Cyber Attacks and QR Codes
 
+## TL;DR
+Phishing & Malware: Malicious QR codes can link to harmful websites or APK installers.
+Rogue Wi-Fi & Custom Schemes: Attackers trick users into joining compromised networks or trigger hidden app actions.
+Overlay Attacks: Fake QR stickers on top of real ones lead to unintended destinations.
+Defense: Check the decoded text, confirm network names, beware of suspicious links, and always keep devices updated.
+
 ## Overview
 While QR codes are incredibly convenient (open a link, add a contact, join Wi-Fi, etc.), they can also be weaponized by cybercriminals. By encoding harmful or deceptive data (like malicious URLs) into a seemingly innocuous grid of squares, attackers can trick users into **unwittingly** visiting phishing sites, installing malware, or connecting to compromised networks.
 
