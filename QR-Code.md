@@ -9,9 +9,9 @@ A **QR (Quick Response) Code** is a two-dimensional barcode containing encoded d
 
 ### 1. URLs (Website Links)
 - **Format**:  
-  \[
-    \texttt{https://example.com/some/page}
-  \]
+```
+https://example.com/some/page
+```
 - **Device Action**:  
   Prompt to open the URL in a web browser.
 - **Typical Use Case**:  
