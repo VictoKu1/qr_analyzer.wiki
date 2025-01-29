@@ -94,7 +94,7 @@ qr_analyzer/
    - **`qr_code_tools`**: Usually for native. For web support, you might adapt or switch to a different library.  
 
 4. **Multi-QR Detection**  
-   - `qr_code_tools` decodes the first discovered code. For multiple codes, you might rely on [**[google_ml_kit](https://pub.dev/packages/google_ml_kit)**](https://pub.dev/packages/google_ml_kit) or a specialized solution.
+   - `qr_code_tools` decodes the first discovered code. For multiple codes, you might rely on **[google_ml_kit](https://pub.dev/packages/google_ml_kit)** or a specialized solution.
 
 5. **AI Limitations**  
    - Standard GPT-3.5/4 endpoints can’t truly see images—so the “initial image analysis” is hypothetical unless you have a **vision-enabled** model.  
@@ -132,4 +132,4 @@ qr_analyzer/
 
 ## License
 
-This project is released under the [[MIT License](https://chatgpt.com/c/LICENSE)](LICENSE). Feel free to modify and distribute, but please include the original license file and attribution.
+This project is released under the [MIT License](LICENSE). Feel free to modify and distribute, but please include the original license file and attribution.
