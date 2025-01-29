@@ -1,6 +1,6 @@
 # QR Codes
 
-##TL;DR
+## TL;DR
 Basics: A QR code is just encoded data (often a URL or command). When scanned, mobile devices interpret the data to do something (open links, join Wi-Fi, add contacts, etc.).
 Common Formats: WIFI:, mailto:, tel:, vCard, event (iCalendar), etc.
 Device Actions: Automatically open browser, dialer, SMS, email client, or connect to Wi-Fi.
