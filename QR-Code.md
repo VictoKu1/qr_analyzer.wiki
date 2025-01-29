@@ -1,5 +1,11 @@
 # QR Codes
 
+##TL;DR
+Basics: A QR code is just encoded data (often a URL or command). When scanned, mobile devices interpret the data to do something (open links, join Wi-Fi, add contacts, etc.).
+Common Formats: WIFI:, mailto:, tel:, vCard, event (iCalendar), etc.
+Device Actions: Automatically open browser, dialer, SMS, email client, or connect to Wi-Fi.
+Risks: Attackers can embed phishing links, rogue Wi-Fi credentials, or malicious prompts, making it vital to analyze QR text before proceeding.
+
 ## What is a QR Code?
 A **QR (Quick Response) Code** is a two-dimensional barcode containing encoded data—often text. When scanned by an app or device camera, the code is decoded into a string of characters that can represent URLs, Wi-Fi settings, contact details, etc. Mobile devices can interpret these data strings and automatically perform actions like opening a website, adding a contact, or connecting to a Wi-Fi network.
 
